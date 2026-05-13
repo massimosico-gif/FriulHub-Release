@@ -1,2 +1,2 @@
-# FriulHub-Release
+# FriulHub-Releases
 Rilasci ufficiali FriulHub
